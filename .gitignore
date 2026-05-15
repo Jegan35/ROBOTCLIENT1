@@ -1,0 +1,23 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+
+# Qt Creator
+.qtcreator/
+*.user
+*.qmlc
+*.jsc
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mesh files
+meshes/*.mesh
