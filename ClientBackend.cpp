@@ -1,6 +1,7 @@
 #include "ClientBackend.h"
 #include <QDebug>
 
+
 // --- THE FIX IS HERE: Use QCoreApplication instead of QNativeInterface ---
 #ifdef Q_OS_ANDROID
 #include <QJniObject>
